@@ -1,0 +1,374 @@
+{
+  "site": "https://toilet.tukang.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/aplikasi/bandara/",
+      "score": 90
+    },
+    {
+      "url": "/aplikasi/hotel/",
+      "score": 90
+    },
+    {
+      "url": "/aplikasi/",
+      "score": 90
+    },
+    {
+      "url": "/aplikasi/kantor/",
+      "score": 90
+    },
+    {
+      "url": "/aplikasi/kapal/",
+      "score": 90
+    },
+    {
+      "url": "/aplikasi/sekolah/",
+      "score": 90
+    },
+    {
+      "url": "/aplikasi/stasiun/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/akrilik/",
+      "score": 87
+    },
+    {
+      "url": "/bahan/grc/",
+      "score": 87
+    },
+    {
+      "url": "/bahan/hpl/",
+      "score": 87
+    },
+    {
+      "url": "/bahan/",
+      "score": 94
+    },
+    {
+      "url": "/bahan/kaca/",
+      "score": 90
+    },
+    {
+      "url": "/bahan/phenolic-board/",
+      "score": 87
+    },
+    {
+      "url": "/bahan/pvc-board/",
+      "score": 87
+    },
+    {
+      "url": "/bahan/wpc/",
+      "score": 87
+    },
+    {
+      "url": "/berita/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/11/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/12/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/13/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/14/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/15/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/16/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/17/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/18/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/19/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/20/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/21/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/22/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/23/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/24/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/25/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/26/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/27/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 87
+    },
+    {
+      "url": "/berita/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/berita/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/category/movable-toilet/",
+      "score": 81
+    },
+    {
+      "url": "/category/movable-toilet/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/movable-toilet/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-akrilik/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-akrilik/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-akrilik/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-grc/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-grc/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-grc/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-hpl/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-hpl/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-hpl/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-kaca/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-kaca/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-kaca/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-phenolic-board/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-phenolic-board/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-phenolic-board/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-pvc-board/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-pvc-board/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-pvc-board/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-wpc/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-wpc/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/partisi-toilet-wpc/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/shower-box/",
+      "score": 81
+    },
+    {
+      "url": "/category/shower-box/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/shower-box/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/toilet-portable/",
+      "score": 81
+    },
+    {
+      "url": "/category/toilet-portable/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/toilet-portable/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 80
+    },
+    {
+      "url": "/category/urinoir/",
+      "score": 81
+    },
+    {
+      "url": "/category/urinoir/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/category/urinoir/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/cubicle/",
+      "score": 90
+    },
+    {
+      "url": "/",
+      "score": 87
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 89
+    },
+    {
+      "url": "/movable/caravan/",
+      "score": 87
+    },
+    {
+      "url": "/movable/container/",
+      "score": 87
+    },
+    {
+      "url": "/movable/",
+      "score": 87
+    },
+    {
+      "url": "/movable/mobile/",
+      "score": 87
+    },
+    {
+      "url": "/portable/couple/",
+      "score": 87
+    },
+    {
+      "url": "/portable/emergency/",
+      "score": 87
+    },
+    {
+      "url": "/portable/",
+      "score": 91
+    },
+    {
+      "url": "/portable/low-price/",
+      "score": 87
+    },
+    {
+      "url": "/portable/premium/",
+      "score": 87
+    },
+    {
+      "url": "/portable/standard/",
+      "score": 87
+    },
+    {
+      "url": "/shower-box/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/urinoir/",
+      "score": 90
+    }
+  ]
+}
